@@ -1,12 +1,7 @@
-/*
-  Script     : test_queries.sql
-  Student    : Hirwa Mihigo Honore
-  Student ID : 20252SEN088
-  Group      : [A/B/C/D]   <-- write your group here
-  Project    : Courier Delivery Analytics and Dispatch System (CDADS)
-  Course     : INSY 8311 Database Development with PL/SQL, Phase IV
-  Purpose    : Test queries: joins, GROUP BY, subqueries and the four views.
-*/
+-- Name: Hirwa Mihigo Honore
+--Student ID: 20252SEN088
+--Group: I
+--Project Name: Courier Delivery Analytics and Dispatch System (CDADS)
 
 SELECT SYS_CONTEXT('USERENV','CON_NAME') AS pdb_name FROM dual;
 

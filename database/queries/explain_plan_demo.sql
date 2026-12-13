@@ -1,12 +1,7 @@
-/*
-  Script     : explain_plan_demo.sql
-  Student    : Hirwa Mihigo Honore
-  Student ID : 20252SEN088
-  Group      : [A/B/C/D]   <-- write your group here
-  Project    : Courier Delivery Analytics and Dispatch System (CDADS)
-  Course     : INSY 8311 Database Development with PL/SQL, Phase IV
-  Purpose    : Show the execution plan of one query before and after adding an index.
-*/
+-- Name: Hirwa Mihigo Honore
+--Student ID: 20252SEN088
+--Group: I
+--Project Name: Courier Delivery Analytics and Dispatch System (CDADS)
 
 SET DEFINE ON
 -- Change CDADS_INDEX to your index tablespace name:
