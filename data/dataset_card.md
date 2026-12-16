@@ -10,8 +10,8 @@ This file describes the raw data in `data/raw/`. The raw file is stored exactly 
 | Name | Zomato Delivery Operations Analytics Dataset |
 | Author | Saurabh Badole (2023), as cited in the Phase 0 proposal |
 | Source link | https://www.kaggle.com/datasets/saurabhbadole/zomato-delivery-operations-analytics-dataset |
-| Licence | **[FILL IN]** copy the "License" field from the Kaggle dataset page. I could not read it from the page text. |
-| Date collected | **[FILL IN]** the date you downloaded the file |
+| Licence |N/A |
+| Date collected | 2/12/2026 |
 | File | `data/raw/Zomato_Dataset.csv` |
 | Format | CSV, comma-separated, one header row, UTF-8 text |
 | Size | 6,371,825 bytes (about 6.1 MB) |

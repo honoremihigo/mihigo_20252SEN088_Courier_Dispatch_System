@@ -4,9 +4,6 @@
 --Project Name: Courier Delivery Analytics and Dispatch System (CDADS)
 
 
--- Run each statement on its own (or the whole script with F5). Every statement marked REJECTED
--- must fail with the error shown. Take one screenshot per test showing the error and your PDB name:
---   SELECT SYS_CONTEXT('USERENV','CON_NAME') AS pdb_name FROM dual;
 SET ECHO ON
 SELECT SYS_CONTEXT('USERENV','CON_NAME') AS pdb_name, USER AS schema_user FROM dual;
 
